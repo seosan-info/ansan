@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>안산 버스 시간표 — 시내버스 실시간 도착·첫차 막차·시외버스 요금 | 안산 생활정보</title>
+<meta name="description" content="안산 시내버스 시간표와 실시간 도착, 첫차·막차, 시외·고속버스 행선지별 출발 시각과 요금을 정리했습니다. 버스 탈 때 바로 찾아볼 수 있게 표로 옮겼습니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://seosan-info.github.io/ansan/guide/bus/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="안산 버스 시간표 — 시내버스 실시간 도착·첫차 막차·시외버스 요금 | 안산 생활정보">
+<meta property="og:description" content="안산 시내버스 시간표와 실시간 도착, 첫차·막차, 시외·고속버스 행선지별 출발 시각과 요금을 정리했습니다. 버스 탈 때 바로 찾아볼 수 있게 표로 옮겼습니다.">
+<meta property="og:url" content="https://seosan-info.github.io/ansan/guide/bus/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<style>
+:root{--ink:#16211c;--ink2:#3d4a44;--muted:#79847e;--paper:#fff;--bg:#f5f6f2;
+--line:#e3e7e1;--line2:#edf0ea;--green:#1f6b52;--green-d:#155141;--green-s:#e8f2ec;
+--gold:#a97512;--gold-s:#fbf2dd;--blue:#2f5f9e;--blue-s:#eaf0f9}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.6;font-size:15px;
+font-family:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+letter-spacing:-.012em;-webkit-font-smoothing:antialiased}
+a{color:var(--green)}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px}
+header.top{background:var(--paper);border-bottom:1px solid var(--line)}
+header.top .wrap{padding:12px 16px}
+header.top .back{display:inline-block;font-size:13px;font-weight:700;text-decoration:none;color:var(--green)}
+header.top .site{margin:6px 0 0;font-size:12px;color:var(--muted)}
+main{padding:22px 0 40px}
+h1{font-size:21px;line-height:1.36;margin:0 0 10px;word-break:keep-all}
+.lead{margin:0 0 6px;color:var(--ink2);font-size:14px;word-break:keep-all}
+.stamp{margin:0 0 18px;font-size:12px;color:var(--muted)}
+nav.toc{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 20px}
+nav.toc b{display:block;font-size:12px;color:var(--muted);margin:0 0 6px;font-weight:700}
+nav.toc ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+nav.toc a{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--green-s);
+text-decoration:none;font-size:12.5px;font-weight:700;color:var(--green-d)}
+h2{font-size:17px;margin:26px 0 8px;padding-top:8px;border-top:1px solid var(--line);word-break:keep-all}
+h2 .n{font-size:13px;font-weight:700;color:var(--gold);margin-left:4px}
+h3{font-size:14.5px;margin:16px 0 6px;color:var(--ink2);word-break:keep-all}
+h3 .n{font-size:12.5px;font-weight:700;color:var(--muted);margin-left:4px}
+p.note,div.note{font-size:12.5px;color:var(--muted);margin:6px 0 12px;word-break:keep-all}
+ul.list{list-style:none;margin:0;padding:0}
+ul.list>li{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 8px}
+.nm{font-size:15px;font-weight:800;word-break:keep-all;overflow-wrap:anywhere}
+.meta,.addr,.hours,.desc,.fee,.age{font-size:13px;color:var(--ink2);margin:2px 0 0;overflow-wrap:anywhere;word-break:keep-all}
+.meta{color:var(--muted);font-size:12.5px}
+.tel{font-size:13px;margin:3px 0 0;overflow-wrap:anywhere}
+.tel a{font-weight:700;text-decoration:none;color:var(--green-d)}
+.badges{list-style:none;display:flex;flex-wrap:wrap;gap:4px;margin:5px 0 0;padding:0}
+.badges li{font-size:11.5px;font-weight:700;color:var(--gold);background:var(--gold-s);
+border-radius:5px;padding:2px 6px}
+.links{margin:7px 0 0;font-size:12.5px;display:flex;gap:6px;flex-wrap:wrap}
+.links a{display:inline-block;padding:3px 9px;border-radius:999px;border:1px solid var(--green-s);
+background:var(--green-s);color:var(--green-d);text-decoration:none;font-weight:700}
+.scrollwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px;background:var(--paper);margin:0 0 12px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:7px 9px;border-bottom:1px solid var(--line2);text-align:left;vertical-align:top;white-space:nowrap}
+th{background:#fafbf8;font-size:12px;color:var(--ink2)}
+td.w{white-space:normal;min-width:120px}
+td.cell{white-space:normal;overflow-wrap:anywhere}
+.nw{white-space:nowrap;overflow-wrap:normal}
+.sum{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:6px}
+.sum li{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:13.5px}
+.sum b{color:var(--gold)}
+.card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:12px;
+padding:11px 13px;margin:0 0 8px;text-decoration:none;color:inherit}
+.card b{display:block;font-size:15px;font-weight:800}
+.card span{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.card em{font-style:normal;color:var(--gold);font-weight:800}
+footer{border-top:1px solid var(--line);background:var(--paper);padding:20px 0 34px;font-size:13px;color:var(--muted)}
+footer h2{font-size:13.5px;border-top:0;margin:0 0 8px;padding:0;color:var(--ink2)}
+footer ul{list-style:none;margin:0 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+footer ul a{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--green-s);
+color:var(--green-d);text-decoration:none;font-weight:700;font-size:12.5px}
+footer .fine{font-size:12px;line-height:1.6;margin:0}
+@media (max-width:420px){h1{font-size:19.5px}body{font-size:14.5px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "안산 생활정보", "item": "https://seosan-info.github.io/ansan/"}, {"@type": "ListItem", "position": 2, "name": "생활정보 가이드", "item": "https://seosan-info.github.io/ansan/guide/"}, {"@type": "ListItem", "position": 3, "name": "버스노선표", "item": "https://seosan-info.github.io/ansan/guide/bus/"}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="back" href="../../">← 안산 생활정보 열기</a>
+<p class="site">안산 생활정보</p>
+</div></header>
+<main><div class="wrap">
+<h1>안산 버스노선표 — 시내버스·시외버스 시간표</h1>
+<p class="lead">안산에서 타는 시내버스 노선과 정류장, 시외·고속버스 시간표입니다. 노선·경유지·첫차·막차·요금을 표로 정리했습니다.</p>
+<p class="stamp">자료 기준 2026-12-12 · 원본 사이트의 자료를 그대로 옮겨 적었습니다.</p>
+<nav class="toc"><b>다른 목록 보기</b><ul><li><a href="../">📋 가이드 전체</a></li><li><a href="../hospital/">🏥 병의원·약국</a></li><li><a href="../mart/">🛒 마트·편의</a></li><li><a href="../sports/">💪 운동·체육</a></li><li><a href="../kids/">🛝 놀이터·키즈</a></li><li><a href="../trip/">🚗 아이 나들이</a></li><li><a href="../event/">🎉 축제·공연</a></li><li><a href="../deal/">🎁 내주변할인</a></li><li><a href="../bus/">🚌 버스노선표</a></li><li><a href="../dong/">🏘️ 동·읍·면별</a></li></ul></nav>
+<h2>시내버스 노선 76개</h2>
+<p class="note">첫차·막차는 기점 출발 기준입니다. 출발 시각은 교통 상황에 따라 달라질 수 있습니다. ‘—’는 공개 자료에 출발 시각이 없는 노선입니다.</p>
+<div class="scrollwrap"><table>
+<thead><tr><th>노선</th><th>운행 방면</th><th>운행 시각</th></tr></thead><tbody>
+<tr><td class="cell"><span class="nw">2</span></td><td class="cell">2 경원여객 → 안산역(도로변)</td><td class="cell"><span class="nw">05:40~22:20</span></td></tr>
+<tr><td class="cell"><span class="nw">3</span></td><td class="cell">3 푸르지오6차후문 → 안산초교</td><td class="cell"><span class="nw">05:30~22:20</span></td></tr>
+<tr><td class="cell"><span class="nw">4-1</span></td><td class="cell">4-1 본오아파트종점 → 한대앞역2번출구</td><td class="cell"><span class="nw">05:20~22:50</span></td></tr>
+<tr><td class="cell"><span class="nw">5</span></td><td class="cell">5 경원여객 → 선부역3번출구</td><td class="cell"><span class="nw">05:00~20:00</span></td></tr>
+<tr><td class="cell"><span class="nw">6</span></td><td class="cell">6 선부동차고지 → 중앙역1번출구</td><td class="cell"><span class="nw">05:10~22:40</span></td></tr>
+<tr><td class="cell"><span class="nw">7</span></td><td class="cell">7 본오동종점 → 양상동종점</td><td class="cell"><span class="nw">05:20~20:40</span></td></tr>
+<tr><td class="cell"><span class="nw">8</span></td><td class="cell">8 안골마을 → 삼천리마을</td><td class="cell"><span class="nw">05:40~22:20</span></td></tr>
+<tr><td class="cell"><span class="nw">8-1</span></td><td class="cell">8-1 회차대기1(미정차) → 현대아파트</td><td class="cell"><span class="nw">04:50~23:10</span></td></tr>
+<tr><td class="cell"><span class="nw">9</span></td><td class="cell">9 선부동차고지 → 중앙역1번출구</td><td class="cell"><span class="nw">06:00~22:00</span></td></tr>
+<tr><td class="cell"><span class="nw">9-1</span></td><td class="cell">9-1 선부동차고지 → 중앙역1번출구</td><td class="cell"><span class="nw">05:40~21:40</span></td></tr>
+<tr><td class="cell"><span class="nw">10</span></td><td class="cell">10 별솔공원 → 중앙역1번출구</td><td class="cell"><span class="nw">05:00~23:40</span></td></tr>
+<tr><td class="cell"><span class="nw">10-1</span></td><td class="cell">10-1 안산해솔중학교 → 상록수역3번출구건너편</td><td class="cell"><span class="nw">05:30~23:10</span></td></tr>
+<tr><td class="cell"><span class="nw">13</span></td><td class="cell">13 별솔공원 → 원시역1번출구</td><td class="cell"><span class="nw">06:00~22:30</span></td></tr>
+<tr><td class="cell"><span class="nw">16</span></td><td class="cell">16 상록수역3번출구건너편 → 별솔공원</td><td class="cell"><span class="nw">06:10~23:00</span></td></tr>
+<tr><td class="cell"><span class="nw">20</span></td><td class="cell">20 경원여객 → 시흥시청후문.종합일자리센터</td><td class="cell"><span class="nw">05:30~20:20</span></td></tr>
+<tr><td class="cell"><span class="nw">22</span></td><td class="cell">22 오이도차고지 → 삼천리마을앞</td><td class="cell"><span class="nw">05:20~22:30</span></td></tr>
+<tr><td class="cell"><span class="nw">30</span></td><td class="cell">30 오이도차고지 → 광덕고등학교</td><td class="cell"><span class="nw">05:00~22:10</span></td></tr>
+<tr><td class="cell"><span class="nw">30-2</span></td><td class="cell">30-2 오이도차고지 → 목감중심상업지구</td><td class="cell"><span class="nw">04:35~23:30</span></td></tr>
+<tr><td class="cell"><span class="nw">34</span></td><td class="cell">34 안산운전면허시험장 → 월곶포구</td><td class="cell"><span class="nw">05:30~20:40</span></td></tr>
+<tr><td class="cell"><span class="nw">38</span></td><td class="cell">38 부천역차고지 → 매화산단.매화지하차도</td><td class="cell"><span class="nw">05:20~23:00</span></td></tr>
+<tr><td class="cell"><span class="nw">50</span></td><td class="cell">50 안산해솔중학교 → KTX광명역1번출구</td><td class="cell"><span class="nw">05:50~22:20</span></td></tr>
+<tr><td class="cell"><span class="nw">51</span></td><td class="cell">51 부곡동산림욕장 → 부곡제2종합시장</td><td class="cell"><span class="nw">08:10~19:30</span></td></tr>
+<tr><td class="cell"><span class="nw">52</span></td><td class="cell">52 경원여객 → 본오아파트앞</td><td class="cell"><span class="nw">04:50~23:10</span></td></tr>
+<tr><td class="cell"><span class="nw">55</span></td><td class="cell">55 본오동종점 → 오이도차고지</td><td class="cell"><span class="nw">04:45~22:50</span></td></tr>
+<tr><td class="cell"><span class="nw">60A</span></td><td class="cell">60A 중앙역2번출구 → 중앙역2번출구</td><td class="cell"><span class="nw">05:30~22:50</span></td></tr>
+<tr><td class="cell"><span class="nw">60B</span></td><td class="cell">60B 중앙역2번출구 → 중앙역2번출구</td><td class="cell"><span class="nw">05:30~22:50</span></td></tr>
+<tr><td class="cell"><span class="nw">61</span></td><td class="cell">61 화진금속공업 → 부천터미널소풍</td><td class="cell"><span class="nw">05:00~23:00</span></td></tr>
+<tr><td class="cell"><span class="nw">62</span></td><td class="cell">62 본오동종점 → 한라비발디1차</td><td class="cell"><span class="nw">04:50~23:10</span></td></tr>
+<tr><td class="cell"><span class="nw">66</span></td><td class="cell">66 반월역앞 → LS오토모티브</td><td class="cell"><span class="nw">04:30~20:00</span></td></tr>
+<tr><td class="cell"><span class="nw">70A</span></td><td class="cell">70A 선부역1번출구.근로복지관 → 선부역1번출구.근로복지관</td><td class="cell"><span class="nw">05:30~23:00</span></td></tr>
+<tr><td class="cell"><span class="nw">70B</span></td><td class="cell">70B 선부역3번출구 → 선부역3번출구</td><td class="cell"><span class="nw">05:30~23:00</span></td></tr>
+<tr><td class="cell"><span class="nw">71</span></td><td class="cell">71 경인합섬앞 → 근로복지공단안산병원</td><td class="cell"><span class="nw">04:10~22:40</span></td></tr>
+<tr><td class="cell"><span class="nw">72</span></td><td class="cell">72 근로복지공단안산병원 → 상록수역앞</td><td class="cell"><span class="nw">06:30~21:30</span></td></tr>
+<tr><td class="cell"><span class="nw">76</span></td><td class="cell">76 본오동종점 → 동보아파트후문.군자교회</td><td class="cell"><span class="nw">05:30~19:50</span></td></tr>
+<tr><td class="cell"><span class="nw">77</span></td><td class="cell">77 선부동차고지 → 부곡중학교</td><td class="cell"><span class="nw">05:10~23:00</span></td></tr>
+<tr><td class="cell"><span class="nw">80A</span></td><td class="cell">80A 안산해솔중학교 → 안산갈대습지</td><td class="cell"><span class="nw">05:40~23:20</span></td></tr>
+<tr><td class="cell"><span class="nw">80B</span></td><td class="cell">80B 안산해솔중학교 → 안산갈대습지</td><td class="cell"><span class="nw">05:40~23:20</span></td></tr>
+<tr><td class="cell"><span class="nw">80C</span></td><td class="cell">80C 본오아파트앞 → 상록수역3번출구건너편</td><td class="cell"><span class="nw">05:30~22:00</span></td></tr>
+<tr><td class="cell"><span class="nw">90</span></td><td class="cell">90 회차대기1(미정차) → 상록수역3번출구건너편</td><td class="cell"><span class="nw">05:40~23:30</span></td></tr>
+<tr><td class="cell"><span class="nw">90A</span></td><td class="cell">90A 안산해솔중학교 → 안산갈대습지</td><td class="cell"><span class="nw">05:30~22:40</span></td></tr>
+<tr><td class="cell"><span class="nw">90B</span></td><td class="cell">90B 안산해솔중학교 → 안산갈대습지</td><td class="cell"><span class="nw">05:50~23:00</span></td></tr>
+<tr><td class="cell"><span class="nw">98</span></td><td class="cell">98 오이도차고지 → 디지털전환허브.그랑시티시그니처타워</td><td class="cell"><span class="nw">04:30~23:00</span></td></tr>
+<tr><td class="cell"><span class="nw">99</span></td><td class="cell">99 오이도차고지 → 삼천리마을</td><td class="cell"><span class="nw">05:20~22:00</span></td></tr>
+<tr><td class="cell"><span class="nw">99-1</span></td><td class="cell">99-1 본오동종점 → 새솔동행정복지센터</td><td class="cell"><span class="nw">05:05~23:00</span></td></tr>
+<tr><td class="cell"><span class="nw">101</span></td><td class="cell">101 경원여객 → 사리운동장</td><td class="cell"><span class="nw">04:15~23:30</span></td></tr>
+<tr><td class="cell"><span class="nw">102</span></td><td class="cell">102 경원여객 → 동명아파트앞</td><td class="cell"><span class="nw">04:30~22:50</span></td></tr>
+<tr><td class="cell"><span class="nw">122</span></td><td class="cell">122 엘씨파워코리아 → 갈마지</td><td class="cell"><span class="nw">05:20~21:00</span></td></tr>
+<tr><td class="cell"><span class="nw">123</span></td><td class="cell">123 화성의과학대학교 → 탄도</td><td class="cell"><span class="nw">04:10~22:00</span></td></tr>
+<tr><td class="cell"><span class="nw">125</span></td><td class="cell">125 정왕동버스차고지 → 본오1동행정복지센터</td><td class="cell"><span class="nw">05:00~22:30</span></td></tr>
+<tr><td class="cell"><span class="nw">171</span></td><td class="cell">171 안산대성실관 → 서울예술대학교연연생활관</td><td class="cell"><span class="nw">06:00~22:30</span></td></tr>
+<tr><td class="cell"><span class="nw">301</span></td><td class="cell">301 본오동종점 → 여의도환승센터(1번승강장)</td><td class="cell"><span class="nw">04:00~22:30</span></td></tr>
+<tr><td class="cell"><span class="nw">320</span></td><td class="cell">320 경원여객 → 여의도환승센터(1번승강장)</td><td class="cell"><span class="nw">04:00~22:50</span></td></tr>
+<tr><td class="cell"><span class="nw">350</span></td><td class="cell">350 경원여객안양차고지 → 함상전망대</td><td class="cell"><span class="nw">04:50~23:00</span></td></tr>
+<tr><td class="cell"><span class="nw">501A</span></td><td class="cell">501A 경원여객 → 수정한양</td><td class="cell"><span class="nw">04:40~22:10</span></td></tr>
+<tr><td class="cell"><span class="nw">501B</span></td><td class="cell">501B 경원여객 → 석수골운동장</td><td class="cell"><span class="nw">04:40~22:10</span></td></tr>
+<tr><td class="cell"><span class="nw">511</span></td><td class="cell">511 경원여객 → 달미역</td><td class="cell"><span class="nw">04:45~22:20</span></td></tr>
+<tr><td class="cell"><span class="nw">525</span></td><td class="cell">525 생명공원 → 고잔역1번출구</td><td class="cell"><span class="nw">04:40~22:00</span></td></tr>
+<tr><td class="cell"><span class="nw">727</span></td><td class="cell">727 메추리섬입구 → 메추리섬입구</td><td class="cell"><span class="nw">07:50~19:00</span></td></tr>
+<tr><td class="cell"><span class="nw">727-1</span></td><td class="cell">727-1 말부흥종점 → 말부흥종점</td><td class="cell"><span class="nw">07:00~19:30</span></td></tr>
+<tr><td class="cell"><span class="nw">737</span></td><td class="cell">737 전곡항.서해랑케이블카 → 구봉도</td><td class="cell"><span class="nw">08:00~18:30</span></td></tr>
+<tr><td class="cell"><span class="nw">1100</span></td><td class="cell">1100 선부동차고지 → 수원역4번출구.노보텔수원</td><td class="cell"><span class="nw">05:00~23:00</span></td></tr>
+<tr><td class="cell"><span class="nw">1200</span></td><td class="cell">1200 원시역1번출구 → 수원역10번출구.역전시장</td><td class="cell"><span class="nw">05:00~21:20</span></td></tr>
+<tr><td class="cell"><span class="nw">3100</span></td><td class="cell">3100 원시역1번출구 → 강남역우리은행</td><td class="cell"><span class="nw">05:20~22:50</span></td></tr>
+<tr><td class="cell"><span class="nw">3100N</span></td><td class="cell">3100N 원시역1번출구 → 강남역우리은행</td><td class="cell"><span class="nw">23:45~00:45</span></td></tr>
+<tr><td class="cell"><span class="nw">3101</span></td><td class="cell">3101 원시역1번출구 → 강남역우리은행</td><td class="cell"><span class="nw">05:35~23:15</span></td></tr>
+<tr><td class="cell"><span class="nw">3103</span></td><td class="cell">3103 본오동종점 → 국가기록원성남분원.코이카</td><td class="cell"><span class="nw">05:50~21:10</span></td></tr>
+<tr><td class="cell"><span class="nw">5609</span></td><td class="cell">5609 새솔고 → 여의도환승센터(2번승강장)</td><td class="cell"><span class="nw">05:10~23:20</span></td></tr>
+<tr><td class="cell"><span class="nw">7070</span></td><td class="cell">7070 경인합섬앞 → 수원역4번출구.노보텔수원</td><td class="cell"><span class="nw">04:30~23:20</span></td></tr>
+<tr><td class="cell"><span class="nw">N60A</span></td><td class="cell">N60A 중앙역2번출구 → 중앙역2번출구</td><td class="cell"><span class="nw">00:10~01:20</span></td></tr>
+<tr><td class="cell"><span class="nw">N60B</span></td><td class="cell">N60B 중앙역2번출구 → 중앙역2번출구</td><td class="cell"><span class="nw">00:10~01:20</span></td></tr>
+<tr><td class="cell"><span class="nw">N70A</span></td><td class="cell">N70A 선부역1번출구.근로복지관 → 선부역1번출구.근로복지관</td><td class="cell"><span class="nw">00:10~01:20</span></td></tr>
+<tr><td class="cell"><span class="nw">N70B</span></td><td class="cell">N70B 선부역3번출구 → 선부역3번출구</td><td class="cell"><span class="nw">00:10~01:20</span></td></tr>
+<tr><td class="cell"><span class="nw">N80A</span></td><td class="cell">N80A 안산해솔중학교 → 안산갈대습지</td><td class="cell"><span class="nw">00:10~01:20</span></td></tr>
+<tr><td class="cell"><span class="nw">N80B</span></td><td class="cell">N80B 안산해솔중학교 → 안산갈대습지</td><td class="cell"><span class="nw">00:10~01:20</span></td></tr>
+<tr><td class="cell"><span class="nw">안산똑버스01</span></td><td class="cell">안산똑버스01 오이도차고지 → 방아머리선착장</td><td class="cell"><span class="nw">07:00~21:00</span></td></tr>
+<tr><td class="cell"><span class="nw">안산똑버스02</span></td><td class="cell">안산똑버스02 경원여객 → 초지역1번출구</td><td class="cell"><span class="nw">06:00~22:00</span></td></tr>
+</tbody></table></div>
+<h2>안산종합버스터미널 출발 시외·고속버스 8개 노선</h2>
+<p class="note">인천공항·동서울·수원·오산·대전·청주·전주 방면 시외버스가 이 터미널에서 출발합니다. 매표소는 오전 6시~오후 8시 운영하고 그 외 시간에는 무인발권기를 씁니다.</p>
+<p class="desc">안산종합버스터미널 — 안산시 상록구 항가울로 410 · 1666-1837</p>
+<p class="meta">공항 1 · 시외 7</p>
+<div class="scrollwrap"><table>
+<thead><tr><th>행선지</th><th>요금</th><th>소요</th><th>출발 시각</th><th>편수</th><th>비고</th></tr></thead><tbody>
+<tr><td class="cell"><span class="nw">인천공항 제2터미널</span></td><td class="cell">9,700원 (심야 11,600원)</td><td class="cell">약 1시간 30분</td><td class="cell"><span class="nw">02:10</span> · <span class="nw">04:25</span> · <span class="nw">04:30</span> · <span class="nw">04:45</span> · <span class="nw">05:00</span> · <span class="nw">05:20</span> · <span class="nw">05:35</span> · <span class="nw">05:55</span> · <span class="nw">06:10</span> · <span class="nw">06:30</span> · <span class="nw">06:45</span> · <span class="nw">07:05</span> · <span class="nw">07:25</span> · <span class="nw">07:45</span> · <span class="nw">08:10</span> · <span class="nw">08:35</span> · <span class="nw">09:00</span> · <span class="nw">09:20</span> · <span class="nw">09:40</span> · <span class="nw">10:00</span> · <span class="nw">10:20</span> · <span class="nw">10:40</span> · <span class="nw">11:00</span> · <span class="nw">11:25</span> · <span class="nw">11:50</span> · <span class="nw">12:10</span> · <span class="nw">12:35</span> · <span class="nw">13:00</span> · <span class="nw">13:30</span> · <span class="nw">13:50</span> · <span class="nw">14:10</span> · <span class="nw">14:30</span> · <span class="nw">14:50</span> · <span class="nw">15:10</span> · <span class="nw">15:35</span> · <span class="nw">16:00</span> · <span class="nw">16:25</span> · <span class="nw">16:50</span> · <span class="nw">17:10</span> · <span class="nw">17:35</span> · <span class="nw">18:05</span> · <span class="nw">18:30</span> · <span class="nw">18:55</span> · <span class="nw">19:20</span> · <span class="nw">19:50</span> · <span class="nw">20:15</span> · <span class="nw">20:40</span> · <span class="nw">22:10</span></td><td class="cell"><span class="nw">48회</span></td><td class="cell">안산터미널 출발 · 하루 48회 · 02:10과 22:10은 심야일반입니다. 제1터미널을 먼저 들른 뒤 제2터미널에 도착합니다.</td></tr>
+<tr><td class="cell"><span class="nw">동서울종합터미널</span></td><td class="cell">6,300원</td><td class="cell">약 1시간 15분</td><td class="cell"><span class="nw">05:50</span> · <span class="nw">06:20</span> · <span class="nw">06:50</span> · <span class="nw">07:20</span> · <span class="nw">07:50</span> · <span class="nw">08:20</span> · <span class="nw">08:50</span> · <span class="nw">09:30</span> · <span class="nw">10:30</span> · <span class="nw">11:20</span> · <span class="nw">12:30</span> · <span class="nw">13:00</span> · <span class="nw">13:30</span> · <span class="nw">14:00</span> · <span class="nw">14:30</span> · <span class="nw">15:00</span> · <span class="nw">16:00</span> · <span class="nw">17:00</span> · <span class="nw">17:40</span> · <span class="nw">18:20</span> · <span class="nw">19:00</span></td><td class="cell"><span class="nw">21회</span></td><td class="cell">안산터미널 출발 · 하루 21회 · 상록수역을 들르는 차도 있습니다. 2호선 강변역과 이어지는 동서울터미널로 갑니다.</td></tr>
+<tr><td class="cell"><span class="nw">수원터미널</span></td><td class="cell">4,500원</td><td class="cell">약 40분</td><td class="cell"><span class="nw">07:00</span> · <span class="nw">07:20</span> · <span class="nw">07:30</span> · <span class="nw">08:30</span> · <span class="nw">09:10</span> · <span class="nw">09:30</span> · <span class="nw">11:10</span> · <span class="nw">11:20</span> · <span class="nw">11:40</span> · <span class="nw">12:10</span> · <span class="nw">12:15</span> · <span class="nw">13:40</span> · <span class="nw">14:10</span> · <span class="nw">14:30</span> · <span class="nw">15:10</span> · <span class="nw">15:40</span> · <span class="nw">15:50</span> · <span class="nw">16:20</span> · <span class="nw">16:40</span> · <span class="nw">17:00</span> · <span class="nw">18:10</span></td><td class="cell"><span class="nw">21회</span></td><td class="cell">안산터미널 출발 · 하루 21회 · 배차가 잦아 수원역·수원 시내로 갈 때 가장 편한 노선입니다.</td></tr>
+<tr><td class="cell"><span class="nw">오산역환승센터</span></td><td class="cell">7,400원</td><td class="cell">약 1시간</td><td class="cell"><span class="nw">07:20</span> · <span class="nw">07:30</span> · <span class="nw">08:30</span> · <span class="nw">09:30</span> · <span class="nw">11:40</span> · <span class="nw">12:10</span> · <span class="nw">12:15</span> · <span class="nw">14:10</span> · <span class="nw">14:30</span> · <span class="nw">15:40</span> · <span class="nw">16:20</span> · <span class="nw">16:40</span></td><td class="cell"><span class="nw">12회</span></td><td class="cell">안산터미널 출발 · 하루 12회 · 오산역에서 1호선으로 갈아탈 수 있습니다.</td></tr>
+<tr><td class="cell"><span class="nw">대전복합터미널</span></td><td class="cell">13,600~17,700원</td><td class="cell">약 2시간</td><td class="cell"><span class="nw">07:00</span> · <span class="nw">08:50</span> · <span class="nw">09:30</span> · <span class="nw">10:30</span> · <span class="nw">11:10</span> · <span class="nw">13:30</span> · <span class="nw">15:30</span> · <span class="nw">16:10</span> · <span class="nw">17:00</span> · <span class="nw">17:50</span> · <span class="nw">20:00</span></td><td class="cell"><span class="nw">11회</span></td><td class="cell">안산터미널 출발 · 하루 11회 · 07:00 일반편만 13,600원이고 나머지는 우등 17,700원입니다.</td></tr>
+<tr><td class="cell"><span class="nw">청주시외버스터미널</span></td><td class="cell">14,700원</td><td class="cell">약 1시간 40분</td><td class="cell"><span class="nw">06:20</span> · <span class="nw">07:20</span> · <span class="nw">09:20</span> · <span class="nw">10:20</span> · <span class="nw">11:20</span> · <span class="nw">12:20</span> · <span class="nw">13:20</span> · <span class="nw">15:20</span> · <span class="nw">16:20</span> · <span class="nw">17:20</span> · <span class="nw">18:10</span> · <span class="nw">19:35</span></td><td class="cell"><span class="nw">12회</span></td><td class="cell">안산터미널 출발 · 하루 12회 · 모두 우등입니다. 청주 시내와 오창 방면으로 이어집니다.</td></tr>
+<tr><td class="cell"><span class="nw">전주시외버스터미널</span></td><td class="cell">24,700원</td><td class="cell">약 3시간</td><td class="cell"><span class="nw">07:30</span> · <span class="nw">09:30</span> · <span class="nw">11:30</span> · <span class="nw">13:30</span> · <span class="nw">15:30</span> · <span class="nw">17:30</span></td><td class="cell"><span class="nw">6회</span></td><td class="cell">안산터미널 출발 · 하루 6회 · 두 시간 간격으로 서고, 모두 우등입니다.</td></tr>
+<tr><td class="cell"><span class="nw">대전청사</span></td><td class="cell">12,100원</td><td class="cell">약 1시간 45분</td><td class="cell"><span class="nw">07:00</span></td><td class="cell"><span class="nw">1회</span></td><td class="cell">안산터미널 출발 · 하루 1회 · 정부대전청사로 바로 들어가는 차입니다.</td></tr>
+</tbody></table></div>
+<h2>기차역 4곳</h2>
+<p class="note">코레일·서울교통공사 노선 안내 2026-12 기준 · 첫차·막차 시각은 역 안내와 앱에서 확인하세요</p>
+<ul class="list">
+<li>
+<p class="nm">안산역</p>
+<p class="meta">4호선 · 수인분당선 · 안산시 단원구 중앙대로 462</p>
+<p class="desc">4호선과 수인분당선이 함께 서는 환승역입니다. 4호선으로 오이도·시흥·금정 방면, 수인분당선으로 인천·부천·수원 방면으로 갈아탈 수 있고, 반월공단 쪽 출퇴근 수요가 많습니다. 역 앞에서 시내버스가 시내 각지로 이어집니다.</p>
+</li>
+<li>
+<p class="nm">중앙역</p>
+<p class="meta">4호선 · 수인분당선 · 안산시 단원구 중앙대로 918</p>
+<p class="desc">안산 시내 중심(고잔·중앙)과 가장 가까운 역입니다. 4호선과 수인분당선이 함께 서고, 역 주변에 상권과 버스정류장이 모여 있습니다. 안산문화광장·문화예술의전당은 도보권입니다.</p>
+</li>
+<li>
+<p class="nm">상록수역</p>
+<p class="meta">4호선 · 안산시 상록구 상록수로 61</p>
+<p class="desc">4호선만 서는 역으로, 본오동·사동 쪽 생활권과 가깝습니다. 동서울·천안·안성·평택 방면 시외버스가 이 역을 들르는 노선이 있어 시외로 나갈 때도 이용합니다.</p>
+</li>
+<li>
+<p class="nm">초지역</p>
+<p class="meta">4호선 · 수인분당선 · 서해선 · 안산시 단원구 중앙대로 620</p>
+<p class="desc">4호선·수인분당선에 서해선까지 세 노선이 만나는 환승역입니다. 서해선으로 시흥시청·소사·부천종합운동장 방면, 수인분당선으로 인천·수원 방면으로 갈아탈 수 있습니다.</p>
+</li>
+</ul>
+</div></main>
+<footer><div class="wrap">
+<h2>이 사이트의 가이드</h2>
+<ul>
+<li><a href="https://seosan-info.github.io/ansan/">🏠 안산 생활정보</a></li><li><a href="https://seosan-info.github.io/ansan/guide/">가이드 전체</a></li><li><a href="https://seosan-info.github.io/ansan/guide/hospital/">🏥 병의원·약국</a></li><li><a href="https://seosan-info.github.io/ansan/guide/mart/">🛒 마트·편의</a></li><li><a href="https://seosan-info.github.io/ansan/guide/sports/">💪 운동·체육</a></li><li><a href="https://seosan-info.github.io/ansan/guide/kids/">🛝 놀이터·키즈</a></li><li><a href="https://seosan-info.github.io/ansan/guide/trip/">🚗 아이 나들이</a></li><li><a href="https://seosan-info.github.io/ansan/guide/event/">🎉 축제·공연</a></li><li><a href="https://seosan-info.github.io/ansan/guide/deal/">🎁 내주변할인</a></li><li><a href="https://seosan-info.github.io/ansan/guide/bus/">🚌 버스노선표</a></li><li><a href="https://seosan-info.github.io/ansan/guide/dong/">🏘️ 동·읍·면별 27곳</a></li>
+</ul>
+<p class="fine">안산 생활정보는 병의원·약국, 마트·편의점, 운동·시설, 놀이터·키즈카페, 아이 나들이, 축제·공연, 할인 이벤트, 버스노선표를 한 장에 모은 동네 생활정보 사이트입니다. 이 페이지는 검색으로 바로 찾아올 수 있도록 같은 자료를 이름·주소·전화와 함께 정리한 것입니다. 영업시간·요금·운행 시각은 바뀔 수 있으니 방문 전에 원본 사이트나 해당 업소에 확인하세요.</p>
+</div></footer>
+</body>
+</html>
